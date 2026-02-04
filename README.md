@@ -1,5 +1,6 @@
-## Hi there 👋
-
+Hola... El link lo tendran solo los que llegaron hasta el final, para que no lo tenga todo el mundo escribirme en telegram para enviarles el archivo .WAV PESO : 223MB
+TELEGRAM: hellboy977
+t.me/hellboy977
 <!--
 **leonsete/leonsete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
